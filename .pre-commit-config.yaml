@@ -23,7 +23,7 @@ repos:
       - id: gitleaks
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.38.2
+    rev: 0.40.0
     hooks:
       - id: check-github-workflows
 
@@ -48,7 +48,7 @@ repos:
         stages: [pre-push]
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.15.20
+    rev: v0.17.6
     hooks:
       - id: ruff
         args: [--fix]
