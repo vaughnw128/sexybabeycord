@@ -40,7 +40,7 @@ repos:
         args: [feat, fix, perf, refactor, docs, test, build, ci, chore, revert]
 
   - repo: https://github.com/bridgecrewio/checkov
-    rev: 3.4.6
+    rev: 3.4.14
     hooks:
       - id: checkov
         args: ["--config-file", ".checkov.yaml", "--quiet"]
